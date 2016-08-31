@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/home?preview=Iteration1.PNG)
+![](http://www.gettyimages.pt/gi-resources/images/Homepage/Hero/PT/PT_hero_42_153645159.jpg)![](https://www.dropbox.com/home?preview=Iteration1.PNG)
