@@ -14,5 +14,9 @@ Account class contains the information about the username, passwords and this cl
 2)Creating ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show
 the analytics graph.
 
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%201/Documentation/Iteration1.PNG]]
 
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%201/Documentation/Iteration%202.PNG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%201/Documentation/Iteration3.PNG]]
 
