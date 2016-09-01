@@ -4,7 +4,7 @@ User can chat with any individual from his friends list, User can also create gr
 and invite his friends to join the group. In addition to that, media like images, video,
 location can be shared with friends and group.
 
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%201/Documentation/Chat%20App-Class.pdf]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%201/Documentation/ChatApp%20-%20Class.PNG]]
 
 Class Diagram for Class Diagram was created. In that I used User, Account, AddFriends, FriendList, Chat, Media as classes.
 The User class contains te information about the webuse like user's firstName, lastName, emailId, gender. User class directly connected to Account and AddFriends classes. The AddFriends class contains the fuctionalities of adding friend.
