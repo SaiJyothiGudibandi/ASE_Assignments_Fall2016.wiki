@@ -6,7 +6,7 @@ Login Page Wireframes:
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%202/Documetation/1-2.PNG]]
 
 Screenshots of LoginPage:
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%202/Documetation/1-4.PNG]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%202/Documetation/1.PNG]]
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%202/Documetation/2.PNG]]
 
 Register:
