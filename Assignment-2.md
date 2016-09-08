@@ -1,1 +1,12 @@
-s
+
+Login Page:
+This Login Page contains the User name and password text fields. It have Login and Register buttons. By clickig the Register button this page navigates to the registration page, and on clicking the login button it navigates to Home Page.
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%202/Documetation/1-1.PNG]]
+
+Register:
+This page contains the in form which can take basic information of the user. Basic information like name- first and last name, password, user name, date of birth, gender, mobile number and email id. For these I used text fields and drop down list for gender selection. And it had a registration button, onclicking on ths the page navigates to login page.
+
+Home Page:
+This page used the external web service to mark start and end points using Google map Web Services and also display the weather details for both the both start and end locations. And this have another option like location auto fill.
+For taking the location information we used two text fields for both places.
+Finally it displays the google map direction with the weather report of the user desired two locations.
