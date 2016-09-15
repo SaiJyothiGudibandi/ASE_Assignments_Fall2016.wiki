@@ -7,6 +7,7 @@ Login Page Wire frame and Screenshots:
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%203/Documetation/2.PNG]]
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%203/Documetation/3.PNG]]
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%203/Documetation/3.PNG]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%203/Documetation/4.PNG]]
 
 2)Testing Mashup Application: In this I used Wiki API, which will help to retrive the data about the text entered in the text filed.
 In this page I put one text field to enter the data and a button.After enter the data and On clicking that button we can get the Information about the word which we entered in the text field.
