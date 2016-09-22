@@ -8,7 +8,7 @@ Text To Speech Conversion:
 
 It has one text field for entering the text and one button to get the speech for the entered text. After enter the text, by clicking the Convert text to speech button, the user can her the voice with the entered text.
 
-wireFraemes:
+WireFraemes:
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%204/Documetation/s%20f1.PNG]]
 
