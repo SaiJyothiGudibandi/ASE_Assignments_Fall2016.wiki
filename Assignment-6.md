@@ -30,8 +30,8 @@ SignUp:
 
 HomePage:
 
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%206/Documetation/Capture4.PNG]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%206/Documetation/22.PNG]]
 
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%206/Documetation/Capture6.PNG]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%206/Documetation/223.PNG]]
 
 
