@@ -2,11 +2,11 @@ Assignment 7 Wiki page:
 
 Ionic framework Application:
 
- This application has Registration and Login. It contains ionic plugins, OAuth plugin for Facebook login, Bar code scanner plugin, which gives the product id by scanning the related bar code and It also has Speech Recognition plugin which converts text- to-speech and speech-to-text.
+ This application has Registration and Login. It contains ionic plugins, Bar code scanner plugin, which gives the product id by scanning the related bar code and It also has Speech Recognition plugin which converts text- to-speech and speech-to-text.
 
 Login Page:
 
-Login page has User name and password text fields, two buttons like login and Facebook login functionalities.
+Login page has User name and password text fields, two buttons like login and registration functionalities.
 
 Registration Page:
 
