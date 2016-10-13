@@ -36,79 +36,68 @@ Wire Frames:
 
 Login:
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/1.PNG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/2.PNG]]
 
 [[]]
 
 Registration:
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/3.PNG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/4.PNG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/5.PNG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/7.PNG]]
 
 Home Page:
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/6.PNG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/8.PNG]]
 
 Text Conversion:
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/9.PNG]]
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/10.PNG]]
 
 [[]]
 
 Bare code Scanner:
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/11.PNG]]
 
-Web Application Pages:
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/12.PNG]]
 
-Login Page:
-
-	This page contains two text fields to enter Username and Password. If you give correct login details and then by click Login button it will redirect to the Home page. It uses firebase ionic plugin to validate the credentials. If you click on Register Link it will direct to the Registration page.
-
-Login Failure Page:
-
-	If you enter Invalid details and try to login It will direct to the Login Page and Display an invalid credentials message. This is due to wrong password or due to incorrect email format etc.
-
-Registration Page:
-
-	If you are logging in for the first time if you click on register link in the Login Page, it will get directed to the Registration Page. You have all your basic details and then click “Register”. If you want to cancel the Registration, then click on Cancel click which will direct to the Login Page. This uses firebase plugin to register the email id. If already the email is registered it will show the error message.
-
-Registration Success page:
-
-	By giving all the details and if the given email was not registered email then It will navigate to the Registration Page and display a message stating that the Registration Successful with that email id.
-
-Screenshots:
-
-Login Page:
-
-[[]]
-
-Registration page:
-
-[[]]
 
 Y-slow:
 
 Y-slow main page:
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/YSlowHome.png]]
 
 Grade Page:
 
-[[]]
-
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/YSlowGrade.png]]
 
 Y-slow components:
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/YSlowComponents.png]]
 
 Statics:
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/YSlowStatistics.png]]
 
 Test Case:
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%205/Documetation/T1.PNG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%205/Documetation/TF1.PNG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%205/Documetation/karma.PNG]]
 
 
 
