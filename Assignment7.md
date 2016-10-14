@@ -34,9 +34,9 @@ Wire Frames:
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/W4.JPG]]
 
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/W1.JPG]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/w5.JPG]]
 
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/W6.JPG]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/w6.JPG]]
 
 Login:
 
