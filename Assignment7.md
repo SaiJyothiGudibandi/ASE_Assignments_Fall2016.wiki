@@ -26,21 +26,23 @@ In this by giving the barcode image, user can get the details about that product
 
 Wire Frames:
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/W1.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/W2.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/W3.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/W4.JPG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/W5.JPG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25207/W6.JPG]]
 
 Login:
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/1.PNG]]
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%207/Documentation/2.PNG]]
-
-[[]]
 
 Registration:
 
