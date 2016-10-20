@@ -10,11 +10,11 @@ This is the **Distance Calculation** page where you enter meters and if you clic
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment8/Documentation/Screenshots/Wire1.PNG]]
 
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment8/Documentation/Screenshots/5.png]]
-
 **ScreenShots**:
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment8/Documentation/Screenshots/3.png]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment8/Documentation/Screenshots/5.png]]
 
 **Meters To Kilometers**:
 
