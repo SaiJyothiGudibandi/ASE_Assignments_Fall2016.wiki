@@ -1,4 +1,4 @@
-********Lab Assignment 8
+****Lab Assignment 8
 
 In this Lab Assignment the application create a web application by using  uses server side mashup to access these services through REST Services.
 
@@ -24,9 +24,9 @@ Meters To Centimeters:
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment8/Documentation/Screenshots/6.png]]
 
-********JUnit Test Cases:
+****JUnit Test Cases:
 
-****Success Test Case:
+********Success Test Case:
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment8/Documentation/Screenshots/1.png]]
 
