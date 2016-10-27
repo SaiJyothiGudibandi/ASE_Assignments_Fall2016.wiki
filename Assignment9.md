@@ -40,9 +40,6 @@ This is the Face Recognition page where you enter the URL of the image containin
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment9/Source/Documentation/Screenshots/12.PNG]]
 
-
-[[]]
-
 **WiKi Page:**
 	
  This is WiKi page, when you enter text in the test field which is then analyzed using WiKi API and gives the data regarding the text which you given in  the text field.
