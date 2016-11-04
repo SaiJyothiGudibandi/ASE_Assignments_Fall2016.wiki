@@ -44,7 +44,7 @@ The registration page contains the fields like First name, Username, Email, Pass
 
 **Mongo DB Registration Success Page:**
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/m1.PNG]]
 
 **Login Page:**
 
@@ -58,7 +58,7 @@ The Login page contains two fields like Username and Password when you enter the
 
 **Mongo DB Users Data Page:**
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/m2.PNG]]
 
 **Home Page:**
 
@@ -76,19 +76,17 @@ The application which contains a field to change the password. Once you enter th
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25252010/Documentation/pswrd%20success%20update.PNG]]
 
-**Mongo DB Update Success Page:**
-
-[[]]
 
 **Delete Page:**
 
 Once you click the Remove account then it will delete current account from the Mongo DB.
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/m3.PNG]]
 
 **Mongo DB Delete Success Page:**
 
-[[]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/m4.PNG]]
+
 
 
 
