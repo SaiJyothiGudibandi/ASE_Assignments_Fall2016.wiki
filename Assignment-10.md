@@ -100,7 +100,7 @@ Once you click the Remove account then it will delete current account from the M
 
 AWS Link:
 
-https://us-west-2.console.aws.amazon.com/elasticbeanstalk/service/util/applicationVersionRedirect?region=us-west-2&applicationName=LabAssignment10&versionLabel=LabAssignment10
+ Sample-env.jxspeb8bmq.us-west-2.elasticbeanstalk.com 
 
 
 
