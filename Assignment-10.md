@@ -76,6 +76,8 @@ The application which contains a field to change the password. Once you enter th
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25252010/Documentation/update1.PNG]]
 
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%2525252010/Capture1.PNG]]
+
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25252010/Documentation/pswrd%20success%20update.PNG]]
 
 
