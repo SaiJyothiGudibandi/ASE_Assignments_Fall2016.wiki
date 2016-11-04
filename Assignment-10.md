@@ -64,6 +64,8 @@ The Login page contains two fields like Username and Password when you enter the
 
 Once the Login is successful then it will be directed to Home Page where you can find all the users list and also options to update and delete current users account details.
 
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%25252010/Capture.PNG]] 
+
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%2010/Documentation/home.PNG]]
 
 **Update Page:**
