@@ -98,7 +98,7 @@ Once you click the Remove account then it will delete current account from the M
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/AWS-2.PNG]]
 
-
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/aws3.PNG]]
 
 [[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/AWS-4.PNG]]
 
