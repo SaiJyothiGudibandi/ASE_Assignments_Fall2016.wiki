@@ -90,11 +90,13 @@ Once you click the Remove account then it will delete current account from the M
 
 **Amazon Web Services:**
 
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/aws1.PNG]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/AWS-1.PNG]]
 
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/aws2.PNG]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/AWS-2.PNG]]
 
-[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/aws3.PNG]]
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/AWS-3.PNG]]
+
+[[https://github.com/saijyothi9/Assignments/blob/master/Assignment%252010/Documentation/AWS-4.PNG]]
 
 AWS Link:
 
